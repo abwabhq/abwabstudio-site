@@ -47,12 +47,18 @@
   --shadow-card: 0 1px 2px rgba(70, 50, 30, 0.10);
   --shadow-raised: 0 18px 40px rgba(70, 50, 30, 0.18), 0 2px 6px rgba(70, 50, 30, 0.10);
   --shadow-button: 0 6px 16px rgba(140, 43, 43, 0.22);
+  --icon-moon: block;         /* the light/dark button shows a moon in light mode, a sun in dark */
+  --icon-sun: none;
   --wrap: 65rem;              /* about 1040 px */
   --gutter: 1rem;             /* 16 px on phones */
 }
 
+/* Dark colors. They apply when the device is in dark mode, unless the visitor chose light with the
+   header button (data-theme="light" on <html>), and whenever the visitor chose dark (data-theme="dark").
+   Without JavaScript, data-theme is never set, so the site simply follows the device. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --ground: #191716;
     --surface: #24211f;
     --ink: #f1eadb;
@@ -73,8 +79,36 @@
     --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4);
     --shadow-raised: 0 18px 40px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.4);
     --shadow-button: 0 6px 16px rgba(0, 0, 0, 0.35);
+    --icon-moon: none;
+    --icon-sun: block;
   }
 }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #191716;
+  --surface: #24211f;
+  --ink: #f1eadb;
+  --muted: #bdb3a4;
+  --accent: #a8392f;
+  --accent-hover: #b94539;
+  --link: #e8a598;
+  --link-hover: #f4c4ba;
+  --on-accent: #fff7ec;
+  --tint: rgba(232, 165, 152, 0.14);
+  --jade-tint: rgba(111, 165, 149, 0.16);
+  --on-jade-tint: #bfd8cc;
+  --rule: #3a3531;
+  --pat-star: #2b2623;
+  --pat-centre: #6b312c;
+  --pat-corner: #2c463f;
+  --bezel: #0e0d0c;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-raised: 0 18px 40px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-button: 0 6px 16px rgba(0, 0, 0, 0.35);
+  --icon-moon: none;
+  --icon-sun: block;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 
@@ -401,3 +435,39 @@ details > summary {
 }
 .card details { margin: 0.25rem 0 0.75rem; }
 .small-note { font-size: 0.9rem; color: var(--muted); }
+
+/* ---------- Top bar: the test-build badge, the language link and the light/dark button ---------- */
+
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.25rem 0.75rem; padding-top: 0.5rem;
+}
+.test-badge {
+  margin: 0; display: inline-flex; align-items: center; gap: 0.45rem;
+  padding: 0.3rem 0.75rem; border-radius: 999px;
+  background: linear-gradient(var(--jade-tint), var(--jade-tint)), var(--ground);
+  color: var(--on-jade-tint); font-size: 0.8rem; font-weight: 600; line-height: 1.3;
+}
+.test-badge::before {
+  content: ""; width: 0.45rem; height: 0.45rem; flex-shrink: 0;
+  background: currentColor; transform: rotate(45deg); border-radius: 1px;
+}
+.tools { display: flex; align-items: center; gap: 0.4rem; margin-inline-start: auto; }
+.lang-switch {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem; border-radius: 999px;
+  background: var(--ground); background: color-mix(in srgb, var(--ground) 88%, transparent);
+  font-size: 0.95rem;
+}
+.lang-switch:lang(ar) { font-family: "Geeza Pro", "SF Arabic", "Noto Sans Arabic", system-ui, sans-serif; }
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--rule); background: var(--ground); color: var(--ink);
+  cursor: pointer; font: inherit;
+}
+.theme-toggle:hover { background: var(--surface); color: var(--link); }
+.theme-toggle[hidden] { display: none; }
+.theme-toggle svg { width: 20px; height: 20px; }
+.theme-toggle .moon { display: var(--icon-moon); }
+.theme-toggle .sun { display: var(--icon-sun); }
+.top-nav { padding-top: 0.25rem; }

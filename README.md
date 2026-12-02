@@ -6,8 +6,8 @@ Plain HTML and one stylesheet, served by GitHub Pages at https://abwabstudio.com
 **Everything in this repository is public.** Do not add source code, keys, internal plans, test data or personal
 details. Contact on the site is email only: support@abwabstudio.com.
 
-No JavaScript, no analytics, no cookies, and no requests to any other site: the fonts, icons and screenshots are
-all served from this repository. The only links to other sites are ordinary links (licenses, sources, other
+No analytics, no cookies, no tracking and no requests to any other site: the fonts, icons and screenshots are
+all served from this repository. The only script is our own small `site.js` for the light/dark button (see below). The only links to other sites are ordinary links (licenses, sources, other
 companies' privacy policies) and `mailto:` links.
 
 ## What is here
@@ -70,7 +70,8 @@ The site uses subsets of the fonts (WOFF2). Rebuild them with `tools/build-fonts
 
 ## Rules for this folder
 
-- No JavaScript, analytics, tracking pixels, or files from other sites.
+- No analytics, tracking pixels, third-party scripts, or files from other sites. The one first-party script,
+  `site.js`, only switches light/dark and remembers that choice on the visitor's device.
 - No images of living beings.
 - Plain language and American spelling. Arabic text is marked `lang="ar" dir="rtl"`.
 - Keep the pages true: when the app changes what it collects, change `privacy.html` and its date before the build

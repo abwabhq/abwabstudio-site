@@ -2,7 +2,7 @@ name: Website
 
 # Publishes the site to GitHub Pages (abwabstudio.com, from CNAME) on every push to main,
 # and by hand from the Actions tab (Run workflow).
-# Only the served files are uploaded: the pages, the stylesheet, assets/, CNAME, favicon.ico,
+# Only the served files are uploaded: the pages, the stylesheet, site.js, assets/, CNAME, favicon.ico,
 # robots.txt and sitemap.xml. README.md, tools/ and .github/ are not served.
 
 on:
@@ -32,7 +32,7 @@ jobs:
       - name: Collect the public files
         run: |
           mkdir _site
-          cp *.html style.css CNAME favicon.ico robots.txt sitemap.xml _site/
+          cp *.html style.css site.js CNAME favicon.ico robots.txt sitemap.xml _site/
           cp -R assets _site/
       - uses: actions/upload-pages-artifact@v3
         with:
