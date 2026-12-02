@@ -140,7 +140,7 @@ h1 { font-size: 1.85rem; margin: 0.5rem 0 1rem; }
 h2 { font-size: 1.35rem; margin: 2.25rem 0 0.6rem; }
 h3 { font-size: 1.1rem; margin: 1.5rem 0 0.3rem; }
 
-ul, ol { padding-left: 1.25rem; }
+ul, ol { padding-inline-start: 1.25rem; }
 li { margin: 0.4rem 0; }
 
 code { font-size: 0.95em; overflow-wrap: anywhere; }
@@ -155,20 +155,19 @@ code { font-size: 0.95em; overflow-wrap: anywhere; }
   width: 100%;
   max-width: var(--wrap);
   margin: 0 auto;
-  padding-left: var(--gutter);
-  padding-right: var(--gutter);
+  padding-inline: var(--gutter);
 }
 
 .skip {
-  position: absolute; left: -999px; top: 0.5rem; z-index: 10;
+  position: absolute; inset-inline-start: 0.5rem; top: 0.5rem; z-index: 10; transform: translateY(-300%);
   background: var(--surface); color: var(--ink); padding: 0.5rem 0.9rem; border-radius: 10px;
 }
-.skip:focus { left: 0.5rem; }
+.skip:focus { transform: none; }
 
 /* ---------- Header band: the app's eight-point-star pattern, fading into the ground ---------- */
 
 .band { position: relative; overflow: hidden; }
-.band-art { position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; }
+.band-art { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
 .p-ground { fill: var(--ground); }
 .p-star { fill: var(--pat-star); }
 .p-centre { fill: var(--pat-centre); }
@@ -183,7 +182,7 @@ code { font-size: 0.95em; overflow-wrap: anywhere; }
   padding-top: 0.75rem; font-size: 0.95rem;
 }
 .top-nav .home {
-  margin-right: auto; gap: 0.5rem;
+  margin-inline-end: auto; gap: 0.5rem;
   color: var(--ink); text-decoration: none; font-weight: 600;
   font-family: "Space Grotesk", -apple-system, sans-serif;
 }
@@ -204,7 +203,7 @@ code { font-size: 0.95em; overflow-wrap: anywhere; }
   background: var(--ground); background: color-mix(in srgb, var(--ground) 90%, transparent);
 }
 .brand-name { margin: 0; font-size: 2rem; line-height: 1.15; }
-.brand-name .arabic { font-size: 0.9em; color: var(--link); margin-left: 0.35rem; white-space: nowrap; }
+.brand-name .arabic { font-size: 0.9em; color: var(--link); margin-inline-start: 0.35rem; white-space: nowrap; }
 
 /* ---------- Landing page ---------- */
 
@@ -273,9 +272,9 @@ figcaption { font-size: 0.88rem; color: var(--muted); text-align: center; margin
 .card ul { margin-top: 0.25rem; }
 
 .facts { list-style: none; padding: 0; margin: 0.5rem 0 1rem; }
-.facts li { position: relative; padding-left: 1.6rem; margin: 0.7rem 0; }
+.facts li { position: relative; padding-inline-start: 1.6rem; margin: 0.7rem 0; }
 .facts li::before {
-  content: ""; position: absolute; left: 0.1rem; top: 0.5em;
+  content: ""; position: absolute; inset-inline-start: 0.1rem; top: 0.5em;
   width: 0.6rem; height: 0.6rem; background: var(--pat-centre); transform: rotate(45deg); border-radius: 1px;
 }
 
@@ -301,7 +300,7 @@ figcaption { font-size: 0.88rem; color: var(--muted); text-align: center; margin
   background: var(--surface);
 }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
-th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--rule); }
+th, td { text-align: start; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--rule); }
 tr:last-child td, tr:last-child th { border-bottom: 0; }
 th { font-weight: 600; }
 thead th { background: var(--tint); }
@@ -399,7 +398,7 @@ pre.notice {
   background: var(--ground);
   background: color-mix(in srgb, var(--ground) 88%, transparent);
 }
-.top-nav .home { padding-right: 0.6rem; border-radius: 999px; background: var(--ground); background: color-mix(in srgb, var(--ground) 88%, transparent); }
+.top-nav .home { padding-inline-end: 0.6rem; border-radius: 999px; background: var(--ground); background: color-mix(in srgb, var(--ground) 88%, transparent); }
 
 /* Text pages: a shorter band, and header, text and footer share one narrower column. */
 .band-slim .band-inner { padding-bottom: 2.25rem; }
@@ -414,7 +413,7 @@ pre.notice {
   .top-nav { gap: 0 0.4rem; font-size: 0.92rem; }
   .top-nav .home .label { position: absolute; width: 1px; height: 1px; overflow: hidden;
     clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }
-  .top-nav .home { padding-right: 0.3rem; }
+  .top-nav .home { padding-inline-end: 0.3rem; }
   .top-nav a:not(.home) { padding: 0 0.5rem; }
 }
 .index-nav { justify-content: flex-end; }
@@ -426,15 +425,16 @@ pre.notice {
 }
 .summary h2 { margin-top: 0.25rem; }
 .summary ul { margin: 0.25rem 0 0.25rem; }
-.steps { padding-left: 1.4rem; margin: 0.5rem 0 1rem; max-width: 34rem; }
-.steps li { margin: 0.5rem 0; padding-left: 0.2rem; }
-.plain-address { font-weight: 600; user-select: all; -webkit-user-select: all; overflow-wrap: anywhere; }
+.steps { padding-inline-start: 1.4rem; margin: 0.5rem 0 1rem; max-width: 34rem; }
+.steps li { margin: 0.5rem 0; padding-inline-start: 0.2rem; }
+.plain-address { font-weight: 600; user-select: all; -webkit-user-select: all; white-space: nowrap; }
 details { margin: 0.75rem 0 1rem; }
 details > summary {
   cursor: pointer; font-weight: 600; padding: 0.6rem 0; color: var(--link);
 }
 .card details { margin: 0.25rem 0 0.75rem; }
-.small-note { font-size: 0.9rem; color: var(--muted); }
+.small-note { font-size: 0.9rem; color: var(--muted); max-width: 40rem; }
+.card.gaps { margin-top: 1rem; }
 
 /* ---------- Top bar: the test-build badge, the language link and the light/dark button ---------- */
 
@@ -471,3 +471,26 @@ details > summary {
 .theme-toggle .moon { display: var(--icon-moon); }
 .theme-toggle .sun { display: var(--icon-sun); }
 .top-nav { padding-top: 0.25rem; }
+
+/* ---------- Arabic pages (<html lang="ar" dir="rtl">) ----------
+   The layout above uses logical sides (inline-start/end), so it mirrors by itself.
+   Body text: the shipped Amiri copy is cut down to the letters of the app's name, so Arabic text uses the
+   reader's own system Arabic font (SF Arabic or Geeza Pro on Apple devices). Latin words stay in Inter. */
+html[lang="ar"] body {
+  font-family: "Inter", "SF Arabic", "Geeza Pro", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
+  line-height: 1.8;
+}
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3,
+html[lang="ar"] .top-nav .home, html[lang="ar"] .button {
+  font-family: "Space Grotesk", "SF Arabic", "Geeza Pro", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans Arabic", Tahoma, sans-serif;
+  font-weight: 700;
+}
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.45; }
+/* Letter spacing and capitals break the joining of Arabic letters. */
+:lang(ar) h1, :lang(ar) h2, :lang(ar) h3, :lang(ar) .eyebrow, .hero h2:lang(ar) { letter-spacing: 0; text-transform: none; }
+:lang(ar) .eyebrow { font-size: 0.9rem; }
+/* English blocks inside an Arabic page (licence notices, email addresses) keep left-to-right order. */
+[dir="ltr"] { text-align: start; }
+pre.notice[dir="ltr"] { text-align: left; }
+.brand-name .arabic.first { margin-inline-start: 0; margin-inline-end: 0.35rem; font-size: 1em; }
+.lang-note { font-size: 0.92rem; color: var(--muted); }

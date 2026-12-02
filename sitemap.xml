@@ -1,8 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://abwabstudio.com/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://abwabstudio.com/privacy.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://abwabstudio.com/terms.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://abwabstudio.com/support.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://abwabstudio.com/credits.html</loc><lastmod>2026-11-23</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://abwabstudio.com/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/"/>
+  </url>
+  <url><loc>https://abwabstudio.com/ar/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/"/>
+  </url>
+  <url><loc>https://abwabstudio.com/privacy.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/privacy.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/ar/privacy.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/privacy.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/terms.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/terms.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/ar/terms.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/terms.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/support.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/support.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/ar/support.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/support.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/support.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/credits.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/credits.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/credits.html"/>
+  </url>
+  <url><loc>https://abwabstudio.com/ar/credits.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://abwabstudio.com/credits.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/credits.html"/>
+  </url>
 </urlset>
