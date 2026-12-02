@@ -49,7 +49,7 @@
   <main id="main" class="wrap page">
 
     <h1>AlSaahib privacy policy (test version)</h1>
-    <p class="meta">Last updated 23 November 2026.</p>
+    <p class="meta">Last updated 2 December 2026.</p>
 
     <p>This page explains what the AlSaahib test version collects, why, where it is kept and for how long. It is
       written for people testing the app through TestFlight, Apple's app for trying apps before they are released.
@@ -63,9 +63,12 @@
         <li><strong>Your voice</strong> in a teacher call goes live to your teacher. It is never recorded or
           stored.</li>
         <li><strong>Emails you send us</strong> are kept for one year, then deleted.</li>
+        <li><strong>Your answers from the first setup</strong> are kept with your account on our server, so a new
+          phone can fill them in again. Your plan, progress and notes stay on your phone.</li>
         <li><strong>When the test ends</strong>, testers' accounts and what our server holds for them are kept, so
-          they carry over to the released app. Your plan and notes stay on your phone.</li>
-        <li><strong>To delete your account</strong>, tap the person icon on Home, then Delete account. Or email us.
+          they carry over to the released app.</li>
+        <li><strong>To delete your account</strong>, tap the person icon on Home, then the card with your email, then
+          Delete account. Or email us.
           No ads, no analytics and no tracking in the app.</li>
       </ul>
     </section>
@@ -132,9 +135,19 @@
             <td data-label="How long">Until you delete your account.</td>
           </tr>
           <tr>
+            <th scope="row">Your answers from the first setup</th>
+            <td data-label="Why">Your goals, minutes a day, your daily reminder choice, how well you read, how much
+              you know of the rules of recitation, the script you chose, and which parts of the Quran you have
+              memorized and how sure you are of each. They are kept with your account so a new phone can fill them
+              in again, and so a teacher you are paired with can prepare for your calls.</td>
+            <td data-label="Where">Our server, and your phone.</td>
+            <td data-label="How long">Until you delete your account.</td>
+          </tr>
+          <tr>
             <th scope="row">Call preferences (only if you join the teacher program)</th>
-            <td data-label="Why">The best time of day for your call and your day off, so we can pair you with a
-              teacher and plan your calls. (Choosing your teacher is not offered yet.)</td>
+            <td data-label="Why">Whether you would prefer a male or a female teacher, the best time of day for your
+              call and your day off, so we can pair you with a teacher and plan your calls. For now you are always
+              paired with a teacher of your own gender. (Choosing a particular teacher is not offered yet.)</td>
             <td data-label="Where">Our server.</td>
             <td data-label="How long">Until you delete your account.</td>
           </tr>
@@ -143,9 +156,10 @@
             <td data-label="Why">For each call: when it was planned, who joined and when, which Quran page was open,
               the teacher's marks on words of the page, the teacher's note, the ratings, and the next passage to
               memorize. From these the server also keeps your progress with your teacher: which pages you passed,
-              mistakes per word, and your streak of calls. You see this after each call. We also keep simple
-              call-quality numbers (for example delay, lost sound and reconnections, with the app version and device
-              type) to fix bad connections.</td>
+              mistakes per word, and your streak of calls. You see your teacher's marks on the page during the call.
+              In this test version the app does not show you the note, the ratings or the marks after the call yet.
+              If the connection or the sound drops during a call, the app also tells our server what kind of drop it
+              was and how long it lasted, so we can fix bad connections.</td>
             <td data-label="Where">Our server. The call itself runs through LiveKit, a company that carries live
               audio.</td>
             <td data-label="How long">Until you delete your account, or until your teacher deletes their account,
@@ -201,7 +215,9 @@
     <p>A teacher you are paired with sees:</p>
     <ul>
       <li>your display name, your gender and your time zone;</li>
-      <li>your calls with them: times, the page, their marks, notes and ratings, and your progress from those calls.</li>
+      <li>your calls with them: times, the page, their marks, notes and ratings, and your progress from those calls;</li>
+      <li>from your first setup: your goals, minutes a day, how well you read, how much you know of the rules of
+        recitation, and which parts of the Quran you have memorized and how sure you are of each.</li>
     </ul>
     <p>Your teacher does not see your email address, your birth year, your own plan or your notes. Teachers agree not
       to record calls or share what is said in them (see the <a href="terms.html">test terms</a>).</p>
@@ -221,19 +237,17 @@
     <ul>
       <li>Your own memorization plan and your progress in it (what you have reviewed and memorized).</li>
       <li>Your notes: the note layers and the marks you add to pages and verses.</li>
-      <li>Your answers from the first setup: your goals, minutes a day, how well you read, how much you know of the
-        rules of recitation, the script you chose, and which parts of the Quran you have memorized and how sure you
-        are of each.</li>
       <li>That you ticked "I am 18 or older", with the date.</li>
-      <li>Your daily reminder choice. The daily reminder and the call reminders (15 and 2 minutes before a teacher
+      <li>The reminders themselves. The daily reminder and the call reminders (15 and 2 minutes before a teacher
         call) are set on your phone, only if you allow notifications.</li>
       <li>Recitation audio you have played, kept for a while so it plays again without the internet.</li>
     </ul>
-    <p><strong>Because these are on the phone only, they are not on a new phone if you log in there, and they are not
-      removed when you delete your account.</strong> Deleting the app removes them. They may be included in your own
-      iPhone or iCloud backup, like other apps' data. If you are signed in to iCloud, the app may also keep a small
+    <p><strong>Because these are on the phone only, they are not on a new phone if you log in there.</strong> When you
+      delete your account in the app, the app also erases your plan, your progress, your notes, the saved recitation
+      audio and the daily reminder from this phone. Deleting the app removes them too. They may be included in your
+      own iPhone or iCloud backup, like other apps' data. If you are signed in to iCloud, the app may also keep a small
       copy of your plan and of which verses you know in your own iCloud account, so it can be restored if you
-      reinstall. We cannot see your iCloud data.</p>
+      reinstall. Deleting your account in the app erases that copy too. We cannot see your iCloud data.</p>
 
     <h2 id="permissions">Microphone and notifications</h2>
     <ul>
@@ -323,17 +337,18 @@
     </ul>
 
     <h2 id="deleting-your-account">Deleting your account</h2>
-    <p>In the app: tap the person icon on Home to open your profile, tap <strong>Delete account</strong>, then
-      <strong>Delete my account</strong>. Or email
+    <p>In the app: tap the person icon on Home to open your profile, tap the card with your email at the top, tap
+      <strong>Delete account</strong>, then <strong>Delete my account</strong>. The app then shows "Your account was
+      deleted." Or email
       <a href="mailto:support@abwabstudio.com?subject=Delete%20my%20account">support@abwabstudio.com</a> from the
       address you signed up with. We will delete it within 7 days and email you when it is done.</p>
     <p>Deleting your account removes, from our server:</p>
     <ul>
       <li>your sign-in (email and password) and your display name;</li>
-      <li>your birth year, gender, time zone and call preferences;</li>
+      <li>your birth year, gender, time zone, call preferences and your answers from the first setup;</li>
       <li>your calls and everything saved from them: marks, notes, ratings, passages and the progress worked out from
         them;</li>
-      <li>your notification records and call-quality numbers;</li>
+      <li>your notification records and the records of dropped connections in your calls;</li>
       <li>your teaching details, if you teach.</li>
     </ul>
     <p>What stays:</p>
@@ -342,7 +357,9 @@
       <li>an internal log that actions happened (for example "an account was deleted"), under an account number that
         no longer leads to you. It holds no email, name or content;</li>
       <li>Supabase's sign-in log and backups, for the limited time above;</li>
-      <li>everything on your phone (your plan, progress and notes). Delete the app to remove those.</li>
+      <li>if you delete your account by email: everything on your phone (your plan, progress and notes). Delete the
+        app to remove those. (Deleting in the app erases them from the phone, as above.)</li>
+      <li>on your phone, the record that you ticked "I am 18 or older", until you delete the app.</li>
     </ul>
     <p>Deletion cannot be undone.</p>
 
