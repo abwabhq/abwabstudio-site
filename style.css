@@ -494,3 +494,22 @@ html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.45; 
 pre.notice[dir="ltr"] { text-align: left; }
 .brand-name .arabic.first { margin-inline-start: 0; margin-inline-end: 0.35rem; font-size: 1em; }
 .lang-note { font-size: 0.92rem; color: var(--muted); }
+
+/* ---------- Print: plain black on white, every collapsed detail shown, link addresses written out ---------- */
+@media print {
+  :root, :root[data-theme] {
+    --ground: #fff; --surface: #fff; --ink: #000; --muted: #333; --link: #000; --rule: #999;
+    --tint: #fff; --jade-tint: #fff; --on-jade-tint: #000;
+    --shadow-card: none; --shadow-raised: none; --shadow-button: none;
+    color-scheme: light;
+  }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .band-art, .skip, .tools, .top-nav, .actions, .phone, .theme-toggle { display: none !important; }
+  details > summary { color: #000; list-style: none; }
+  details > :not(summary) { display: block; }
+  .table-wrap { overflow: visible; border-color: #999; }
+  a[href^="http"]::after, a[href^="mailto:"]::after { content: " (" attr(href) ")"; font-size: 0.85em; overflow-wrap: anywhere; }
+  .card, .info li, .summary, .toc { box-shadow: none; border: 1px solid #999; }
+  h2, h3 { break-after: avoid; }
+  tr, li { break-inside: avoid; }
+}

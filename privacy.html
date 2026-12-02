@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-FhXSNwzmpcA+n8B3hIEm0bUPttnL7Za8uPPMHpukSeM='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
   <title>AlSaahib Privacy (TestFlight test)</title>
@@ -10,7 +12,6 @@
   <link rel="alternate" hreflang="en" href="https://abwabstudio.com/privacy.html">
   <link rel="alternate" hreflang="ar" href="https://abwabstudio.com/ar/privacy.html">
   <link rel="alternate" hreflang="x-default" href="https://abwabstudio.com/privacy.html">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="https://abwabstudio.com/privacy.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AlSaahib">
@@ -109,15 +110,22 @@
     <nav class="toc" aria-label="On this page">
       <p class="toc-title">On this page</p>
       <ul>
+        <li><a href="#who">Who runs the app</a></li>
+        <li><a href="#adults">Adults only</a></li>
         <li><a href="#collect">What we collect</a></li>
+        <li><a href="#admin">Who at Abwab Studio can see your data</a></li>
         <li><a href="#teacher-sees">What your teacher can see</a></li>
+        <li><a href="#not-collected">What we do not collect</a></li>
         <li><a href="#phone">What stays on your phone</a></li>
+        <li><a href="#permissions">Microphone and notifications</a></li>
         <li><a href="#teaching">If you apply to teach</a></li>
         <li><a href="#companies">Companies that handle data for us</a></li>
+        <li><a href="#where">Where your data is stored</a></li>
         <li><a href="#how-long">How long we keep data</a></li>
         <li><a href="#deleting-your-account">Deleting your account</a></li>
         <li><a href="#rights">Your rights</a></li>
         <li><a href="#website">This website</a></li>
+        <li><a href="#changes">Changes to this policy</a></li>
       </ul>
     </nav>
 
@@ -135,7 +143,7 @@
     <h2 id="collect">What we collect, why, where it is kept and for how long</h2>
     <p>"Our server" means our database at Supabase, the company that hosts it. The table lists each kind of data,
       why we need it, where it is kept and for how long.</p>
-    <details>
+    <details open>
       <summary>Details: what we collect</summary>
     <div class="table-wrap stack">
       <table>

@@ -1,4 +1,5 @@
+# During the small invited test, every page carries <meta name="robots" content="noindex, nofollow">.
+# Crawling stays allowed so search engines can see that tag. At public launch, remove the tag from the
+# pages and add back: Sitemap: https://abwabstudio.com/sitemap.xml
 User-agent: *
 Allow: /
-
-Sitemap: https://abwabstudio.com/sitemap.xml
